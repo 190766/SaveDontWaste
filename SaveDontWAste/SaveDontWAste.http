@@ -1,0 +1,6 @@
+@SaveDontWAste_HostAddress = http://localhost:5023
+
+GET {{SaveDontWAste_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

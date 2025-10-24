@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ECO.CORE/ECO.CORE.csproj" />
+  <Project Path="Eco.infra/Eco.infra.csproj" />
+  <Project Path="ECOKHAERAPP/ECOKHAERAPP.csproj" />
+  <Project Path="SaveDontWAste/SaveDontWAste.csproj" />
+</Solution>
